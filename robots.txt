@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://norafoster710.github.io/aircoreliftai-web/sitemap.xml
